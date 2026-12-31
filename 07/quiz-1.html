@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>연습문제 1</title>
+    <style>
+      .container {
+        width: 500px;
+        padding: 10px;
+        border: 1px solid #ccc;
+      }
+      /* class=subject 입력된 모든 <span>요소들을 한번에 선택해서 스타일 설정*/
+      .subject {
+        color: #ad3000; /*  텍스트 색상을 어두운 빨간색(#ad3000)으로 설정  */
+        font-weight: 700; /* 글자 굵기 400이 보통 굵기,700이 굵게(bold와 같음),숫자가 클수록 두꺼워짐*/
+        font-size: larger;/*글자 크기를 기본보다 한 단계 크게.
+                          16px처럼 숫자를 고정하지 않고, 주변 글자보다 조금 크게 보이게하는 상대 크기*/
+      }
+
+      ul {
+        list-style-type: none; /*목록의 기본 블릿기호 제거*/
+        /*기본 목록 기호 종류를 '없앰'으로 disc(),circle(),square(),decimal(1.2.) 대신 기호를 표시하지 않음*/
+      }
+
+      /*li: 목록의 각 한줄. 항목과 항목 사이가 붙어 보이지 않개 줄 높이를 늘림*/
+      li {
+        line-height: 2; /*목록 항목의 줄 간격을 2.0(2배)으로 설정
+                          단위 없는 숫자는 글자크기의 몇 배 라는 뜻.
+                          70px처럼 픽셀로 고정한 높이가 아니라, 글자가 커지면 줄간격도 같이 커짐*/
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>최신 웹 디자인 트렌드</h1>
+      <ul>
+        <li>
+          <span class="subject">반응형 웹 디자인</span> - 다양한 화면 크기에
+          최적화하다
+        </li>
+        <li><span class="subject">플랫 디자인 </span> - 입체에서 평면으로</li>
+        <li><span class="subject">풀스크린 배경 </span> - 콘텐츠에 집중</li>
+        <li>
+          <span class="subject">원 페이지 사이트 </span> - 한 페이지에 모든
+          내용을 담다
+        </li>
+        <li>
+          <span class="subject">패럴랙스 스크롤링 </span> - 동적인 효과로 강한
+          인상을!
+        </li>
+        <li>
+          <span class="subject">웹 폰트 </span> - 웹 타이포그래피를 받쳐주는
+          기술
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

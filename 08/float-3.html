@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 
+      문서의 문자 인코딩을 UTF-8로 설정
+      (전 세계 언어가 깨지지 않도록)
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 
+      모바일/PC 화면 크기에 맞춰 자동으로 조정
+    -->
+    <title>Document</title>
+
+    <style>
+       
+      div {
+        margin: 10px;   /* 바깥 여백: 박스와 박스 사이 거리 */
+        padding: 20px;  /* 안쪽 여백: 박스 내부 글자와 테두리 사이 거리 */
+      }
+
+       
+      #box1 {                 /*<div id="box1">박스1</div>요소 선택*/
+        background: #ffd800; /* 노란색 배경 */
+        float: left;         /* 왼쪽으로 띄워서 나란히 배치 */
+      }
+
+       
+      #box2 {                 /*<div id="box2">박스2</div>요소 선택*/
+        background: #0094ff; /* 파란색 배경 */
+        float: left;         /* 왼쪽으로 띄워서 나란히 배치 */
+      }
+
+       
+      #box3 {                 /*<div id="box3">박스3</div>요소 선택*/
+        background: #00ff21; /* 초록색 배경 */
+        float: left;         /* 왼쪽으로 띄워서 나란히 배치 */
+      }
+
+       
+      #box4 {                /*<div id="box4">박스4</div>요소 선택*/
+        background: purple;  /* 보라색 배경 */
+        clear: left;         
+    
+           
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+      실제 화면에 보이는 내용
+      id가 각각 다르므로 각자 다른 스타일 적용
+    -->
+    <div id="box1">박스1</div><!-- 노란색 박스, 왼쪽으로 떠서 나란히 배치 -->
+    
+    <div id="box2">박스2</div><!-- 파란색 박스, 왼쪽으로 떠서 나란히 배치 -->
+    
+    <div id="box3">박스3</div><!-- 초록색 박스, 왼쪽으로 떠서 나란히 배치 -->
+    
+    <div id="box4">박스4</div><!-- 보라색 박스, clear:left로 플로팅 해제되어 새 줄에서 시작 -->
+    
+  </body>
+</html>

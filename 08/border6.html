@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      #circle {
+        border-radius: 50%;
+        /* 의미:
+          - 박스(또는 이미지)의 모서리를 완전히 둥글게 만들어 원형으로 변환
+          - 50% → 가로와 세로 길이의 절반만큼 둥글게 처리
+          - 이미지가 정사각형이면 완전한 원, 직사각형이면 타원 형태
+        */
+      }
+    </style>
+  </head>
+  <body>
+    <img src="images/photo.jpg" />
+    <img src="images/photo.jpg" id="circle" />
+    <!--
+    🔹 화면 결과
+
+        1.첫 번째 이미지 → 모서리 직각 (기본값)
+
+        2.두 번째 이미지 → 원형(또는 타원형)
+
+          - 이미지가 정사각형이면 완전한 원
+          - 직사각형이면 타원
+    -->
+  </body>
+</html>

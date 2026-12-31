@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>상품 소개 페이지</title>
+
+<style>
+ /*
+  아이디 선택자 기호 
+  #
+
+  아이디 선택 기호 사용 형태
+
+  #아이디명 { 속성명: 설정값; }
+  해석:아이디선택 #은 #아이디명으로 id="아이디명"이 입력된 요소한쌍만 선택합니다.
+
+  예)  <h1>안녕</h1>
+       <h2 id="test">안녕2</h1>   <=요소가 선택되어 "안녕2"글자 색상이 파랑으로 변경됨
+       <p>문장</p>
+
+       #test { color:blue; }
+ */
+ /*
+      #               id
+      #container      id="container" 입력된 요소 한쌍만 최종 선택해옴
+      #container{}    id="container" 입력된 요소 한쌍을 최종 선택{}입력해 스타일을 설정함
+
+ */
+ #container {
+            width: 500px;                 /* 선택해온 <div id="container">...</div>요소 영역의 너비를 500px로 설정*/
+            border:1px dotted black;    /* 바깥선 두께 1px, 바깥선 점선, 바깥선 색상 검정*/
+            margin: 10px auto;            /* 위쪽 아래쪽 바깥여백 10px, 좌우 바깥여백은 auto(가운데정렬)*/
+            padding: 100px;               /* 위쪽 오른쪽 아랫쪽 왼쪽 모두 공통으로 안쪽여백 100px만큼 더 설정*/
+          
+             
+
+ }
+ </style> 
+  
+</head>
+<body>
+  <!-- id="container" → CSS에서 #container 로 불러올 수 있음 -->
+  <div id="container">
+    <h1>레드향</h1>
+    <p>껍질에 붉은 빛이 돌아 레드향이라 불린다.</p>
+    <p>레드향은 한라봉과 귤을 교배한 것으로 일반 귤보다 2~3배 크고, 과육이 붉고 통통하다.</p>
+    <p>비타민 C와 비타민 P가 풍부해 혈액순환, 감기예방 등에 좋은 것으로 알려져 있다.</p>
+  </div>
+</body>
+</html> 

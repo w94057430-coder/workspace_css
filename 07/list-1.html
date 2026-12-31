@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+    /*class="book1"입력된 <ul class"book1">...</ul>요소 한쌍 선택*/
+    .book1{
+      /*리스트 항목앞의 표시 스타일 블릿 제거*/
+      list-style-type:none;
+    }
+    /*class="book2" 입력된 <ol class="book2">...</ol>요소 한쌍 선택*/
+    .book2{
+      /*순서있는 항목 앞의 1,2,3 숫자 순서가 A,B,C 대문자 알파벳 순서로 변경*/
+      list-style-type:upper-alpha;
+    }
+    </style>
+  </head>
+  <body>
+    <h1>도서 시리즈</h1>
+    <ul class="book1">
+      <li>Do it! 시리즈</li>
+      <li>된다 시리즈</li>
+      <li>DCM 프로 사진가</li>
+    </ul>
+
+    <ol class="book2">
+      <li>Do it! 시리즈</li>
+      <li>된다 시리즈</li>
+      <li>DCM 프로 사진가</li>
+    </ol>
+  </body>
+</html>

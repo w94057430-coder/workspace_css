@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- HTML5 문서임을 알림 -->
+<html lang="ko"> <!-- 문서 언어를 한국어로 설정 -->
+<head>
+  <meta charset="UTF-8"> <!-- 문자 인코딩 UTF-8 (한글 깨짐 방지) -->
+  <title>원형 그러데이션</title> <!-- 브라우저 탭에 표시될 제목 -->
+  <style>
+    div {
+      width:500px;   /* div의 가로 크기를 500픽셀로 설정 */
+      height:300px;  /* div의 세로 크기를 300픽셀로 설정 */
+      margin:10px;   /* div 요소 사이의 바깥 여백을 10픽셀로 설정 */
+    }
+
+    /* === 타원형(radial) 그러데이션 === */
+    .grad1 {
+      background:red;  
+      /* gradient를 지원하지 않는 구형 브라우저용 기본 배경색 (fallback) */
+
+      background: radial-gradient(white, yellow, red);  
+      /* 문법: radial-gradient([모양], 색상1, 색상2, 색상3 ...)
+         - 모양(shape)을 지정하지 않으면 기본값은 'ellipse'(타원형)입니다.
+         - 색상들은 안쪽에서 바깥쪽으로 점점 바뀝니다.
+           → 중심(가운데) : white (흰색)
+           → 중간 부분 : yellow (노란색)
+           → 가장 바깥쪽 : red (빨간색)
+         - 따라서 타원 모양의 흰색→노랑→빨강 그라데이션이 표현됩니다.
+      */
+    }
+
+    /* === 원형(circle) 그러데이션 === */
+    .grad2 {
+      background:red;  
+      /* gradient를 지원하지 않는 구형 브라우저 대비용 기본 배경색 */
+
+      background: radial-gradient(circle, white, yellow, red);  
+      /* 문법: radial-gradient(circle, 색상1, 색상2, ...)
+         - 'circle'을 명시하면 정확히 원형으로 그라데이션을 그림.
+         - 중심(가운데) : white
+         - 중간 부분 : yellow
+         - 바깥쪽 : red
+         - 결과: 정원(동그란 원) 모양의 흰색→노랑→빨강 그러데이션.
+      */
+    }
+  </style>
+</head>
+<body>
+  <div class="grad1"></div> <!-- 타원형 그러데이션 div -->
+  <div class="grad2"></div> <!-- 원형 그러데이션 div -->
+</body>
+</html>

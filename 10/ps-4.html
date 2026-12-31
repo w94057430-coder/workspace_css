@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- HTML5 문서 선언 -->
+<html lang="ko"> <!-- 문서 언어: 한국어 -->
+<head>
+  <meta charset="UTF-8"> <!-- 인코딩 UTF-8 -->
+  <title>가상 요소</title>
+  <style>
+    .container {
+      width: 960px;   /* 컨테이너 너비 960px */
+      margin : 0 auto; /* 화면 가운데 정렬 */
+    }
+
+    ul li {
+      margin:15px; /* 각 li(목록 아이템) 사이에 여백 15px */
+    }
+
+    /* li 태그 중 class="new"가 붙은 요소 뒤에 추가 내용 삽입 */
+    li.new::after {
+      content:"NEW!!";         /* 실제 화면에 표시될 텍스트 */
+      font-size:x-small;        /* 글자 크기: 아주 작게 */
+      padding:2px 4px;          /* 안쪽 여백: 위아래 2px, 좌우 4px */
+      margin: 0 10px;           /* 좌우에 10px의 바깥 여백 */
+      border-radius:2px;        /* 모서리를 둥글게 */
+      background:#f00;          /* 배경색 빨간색 */
+      color:#fff;               /* 글자색 흰색 */
+    }
+
+    /* 두 번째(li:nth-of-type(2))와 세 번째(li:nth-of-type(3)) 목록 아이템 앞에 추가 */
+    li:nth-of-type(2)::before, /* 제품 B */
+    li:nth-of-type(3)::before  /* 제품 C */
+    {
+      content:"NEW!!";          /* 삽입할 텍스트 */
+      font-size:x-small;        /* 글자 크기: 작게 */
+      padding:2px 4px;          /* 안쪽 여백 */
+      margin: 0 10px;           /* 좌우 여백 */
+      border-radius:2px;        /* 모서리 둥글게 */
+      background:rgb(43, 0, 255); /* 배경 파란색 */
+      color:#fff;               /* 글자 흰색 */
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>제품 목록</h1>
+    <ul>
+      <li class="new">제품 A</li> <!-- class="new" → 뒤에 빨간 NEW!! -->
+      <li>제품 B</li>             <!-- nth-of-type(2) → 앞에 파란 NEW!! -->
+      <li>제품 C</li>             <!-- nth-of-type(3) → 앞에 파란 NEW!! -->
+      <li class="new">제품 D</li> <!-- class="new" → 뒤에 빨간 NEW!! -->
+    </ul>
+  </div>
+</body>
+</html>

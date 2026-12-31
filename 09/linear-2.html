@@ -1,0 +1,41 @@
+<!DOCTYPE html> <!-- HTML5 문서임을 알리는 선언 -->
+<html lang="ko"> <!-- 문서 언어를 한국어로 설정 -->
+<head>
+  <meta charset="UTF-8"> <!-- 문자 인코딩을 UTF-8로 설정 (한글 깨짐 방지) -->
+  <title>선형 그러데이션</title> <!-- 브라우저 탭 제목 -->
+  <style>
+    div {
+      width:500px;        /* div의 가로 너비를 500px로 지정 */
+      height:300px;       /* div의 세로 높이를 300px로 지정 */
+      border-radius:10px; /* div의 모서리를 10px만큼 둥글게 처리 */
+    }
+
+    .grad { 
+      background: #f00;  
+      /* background 속성 → 요소 배경을 설정
+         여기서는 단순히 색상 #f00(빨강)으로 지정
+         → 구형 브라우저(gradient 미지원용) 대비 '폴백 색상' 역할 */
+
+      background: linear-gradient(45deg, #f00, #fff);  
+      /* background 속성에 CSS3 함수 linear-gradient() 적용
+         - 문법: linear-gradient(방향 또는 각도, 시작색상, 끝색상 [, 추가색상...])
+         
+         1) 45deg : 각도를 사용
+            - 0deg : 위쪽 → 아래쪽 (top → bottom)
+            - 90deg : 왼쪽 → 오른쪽 (left → right)
+            - 180deg : 아래쪽 → 위쪽 (bottom → top)
+            - 45deg : 왼쪽 아래 → 오른쪽 위 방향
+              (즉, 그라데이션이 오른쪽 위 대각선으로 진행됨)
+
+         2) #f00 : 시작 색상 (빨간색)
+         3) #fff : 끝 색상 (흰색)
+
+         → 결과: div의 배경이 빨강(#f00)에서 흰색(#fff)으로
+                  대각선(왼쪽 아래 → 오른쪽 위) 방향으로 부드럽게 변함 */
+    }
+  </style>
+</head>
+<body>
+  <div class="grad"></div> <!-- grad 클래스를 적용한 div → 그라데이션 배경 -->
+</body>
+</html>

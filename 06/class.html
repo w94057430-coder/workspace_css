@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+       <meta charset="UTF-8">
+
+       -브라우저에게 이 문서의 글자 인코딩을 알려 주는 태그.
+        지정하지 않으면 한글이 깨져 보일 수 있다.
+
+       meta       <- 화면에 안 보이는 문서 정보를 담는 태그
+       charset    <- 문자 집합(인코딩)을 지정하는 속성
+       "UTF-8"    <- 한글, 영문, 이모지 등을 표현하는 국제 표준 인코딩
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <!--
+       class 선택자     .클래스명
+
+       -class 선택자 문법은 
+       html태그에 class="클래스명"이 작성된 요소들만 선택해 오는 문법이다.
+
+       -작성문법
+               .클래스명{
+                        속성명:설정값;
+               }
+
+       -작성문법 해석
+       .            <- class속성
+       .클래스명    <- class속성에 설정된 클래스명이 입력된 요소들만 선택해옵니다.
+-->            
+
+  <style>
+
+  p{ 
+    <font-style:italic;
+
+}
+
+/*
+     .        class
+     .class   class="accent" 입력되어있는 요소들(h1,span)을 다중 선택해옵니다.
+*/
+
+.accent{
+        border: 1px solid black;/*영역 바깥 테두리 선 굵기 1px,
+                                  solid 가는 실선,
+                                  black 선색상을 검정
+                                  */
+}
+/* .         class
+   .bg       class="bg" 입력된 요소들을 선택해서 가져옴
+   .bg{  }   class="bg" 입력된 요소들을 선택해서 가져와 스타일을 설정할 영역을 {  }로 표시한다.
+*/
+ .bg{
+     background-color: aqua; /* 선택한 배경색을 aqua(밝은 하늘색)으로 설정*/
+
+ }
+</style>
+</head>
+<body>
+
+  <div>
+    <h1 class="accent bg">레드향</h1>
+    <p>껍질에 붉은 빛이 돌아 <span class="accent">레드향</span>이라 불린다.</p>
+    <p>레드향은 한라봉과 귤을 교배한 것으로 일반 귤보다 2~3배 크고, 과육이 붉고 통통하다.</p>
+    <p>비타민 C와 비타민 P가 풍부해 혈액순환, 감기예방 등에 좋은 것으로 알려져 있다.</p>
+  </div>
+
+  </body>
+</html>

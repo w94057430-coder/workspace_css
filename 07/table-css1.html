@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /*태그명 table을 이용하여<table>..</table>요소 한쌍 선택*/
+    table{
+      /*표 전체 테두리 선 설정
+       테두리 선 굵기 -> 1px
+       테두리 선 종류 -> 가는 실선 solid
+       테두리 선 색상 -> 검정 black
+    */ 
+    border:1px solid black;
+    /*표 제목의 위치를 표아래로 설정
+      표아래로 설정 ->bottom*/
+    caption-side:bottom; 
+    }
+    /*태그명 선택자인? td, th 입력해 입력되어있는 모든 <td></td>와 <th></th>들을 한번에 선택*/
+    td, th{
+        /*바깥 테두리 설정
+          바깥 테두리 선 굵기 -> 1px
+          바깥 테두리 선 종류 -> 점선 dotted*/
+    border: 1px dotted black;
+    /*각 셀의 글자의 안쪽 여백 설정
+      안쪽 위쪽,오른쪽,아래쪽,왼쪽 여백을 공통으로 -> 10px*/
+    padding: 10px;
+    /*각 셀의 글자를 정렬
+         글자 중앙 정렬 ->center
+    */
+    text-align:center;
+    }
+    
+  </style>
+</head>
+<body>
+  <h2>상품 구성</h2>
+  <table> <!-- 테이블 시작 -->
+    <caption>선물용과 가정용 상품 구성</caption>
+    <!-- caption → 표 제목 -->
+
+    <thead> <!-- 테이블 머리글 -->
+      <tr> <!-- 행(row) -->
+        <th>용도</th> <!-- 열 제목 -->
+        <th>중량</th>
+        <th>갯수</th>
+        <th>가격</th>
+      </tr>
+    </thead>
+
+    <tbody> <!-- 테이블 내용 -->
+      <tr> <!-- 첫 번째 행 -->
+        <td rowspan="2">선물용</td> <!-- rowspan → 행 병합 (2행 합침) -->
+        <td>3kg</td>
+        <td>11~16과</td>
+        <td>35,000원</td>
+      </tr>
+      <tr> <!-- 두 번째 행 -->
+        <td>5kg</td>
+        <td>18~26과</td>
+        <td>52,000원</td>       
+      </tr>
+      <tr> <!-- 세 번째 행 -->
+        <td rowspan="2">가정용</td>
+        <td>3kg</td>
+        <td>11~16과</td>
+        <td>30,000원</td>
+      </tr>
+      <tr> <!-- 네 번째 행 -->
+        <td>5kg</td>
+        <td>18~26과</td>
+        <td>47,000원</td>       
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    /* -----------------------
+      p 선택자: 모든 단락 글자에 적용
+    ------------------------*/
+    p{
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;  
+      /* font-family → 글꼴 지정
+        값 여러 개 지정 가능 → 브라우저에 설치된 순서대로 적용
+        Impact → 우선 적용, 없으면 Haettenschweiler
+        없으면 'Arial Narrow Bold', 마지막으로 기본 sans-serif 글꼴 적용
+        → 여러 글꼴을 지정해 호환성을 높임 */
+
+      font-size: 80px;  
+      /* font-size → 글자 크기 지정
+        값 80px → 글자 높이를 80픽셀로 설정 */
+
+      text-shadow: 3px 3px 1px #ccc;  
+      /* text-shadow → 글자 그림자 설정
+        값 순서:
+          3px → 그림자 가로 이동 (오른쪽 3px)
+          3px → 그림자 세로 이동 (아래로 3px)
+          1px → 그림자 흐림 정도(blur radius)
+          #ccc → 그림자 색상(연한 회색)
+        → 글자 오른쪽 아래로 연한 회색 그림자 표시 */
+    }
+    /*class="spacing1" 입력된 <p class=spacing1">CSS</p>요소 한쌍만 선택*/
+    .spacing1{
+      letter-spacing: 0.2em; /*글자 사이의 간격을 0.2em 띄워 표현*/
+    }
+    /*class="spacing2" 입력된 <p class="spacing2">CSS</p>요소 한쌍만 선택*/
+    .spacing2{
+      letter-spacing: 0.5em; /*글자 사이의 간격을 0.5em 띄워 표현*/
+    }
+     
+    
+
+
+  </style>
+
+</head>
+<body>
+  <p>CSS</p>
+  <p class="spacing1">CSS</p>
+  <p class="spacing2">CSS</p>
+
+</body>
+</html>

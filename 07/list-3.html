@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  /*  
+   class=inside 입력되어있는 두번째 <ul class="inside">...</ul>요소 한쌍 선택
+  */
+  .inside{
+    list-style-position: inside;  
+    /* list-style-position → 리스트 항목 글머리표 위치 지정
+      값 inside → 글머리표(불릿)가 텍스트 안쪽으로 들어가서 
+                    항목 첫 글자와 같은 줄에 표시
+      기본값은 outside → 글머리표가 텍스트 바깥쪽, 들여쓰기 효과 발생
+      → 클래스 적용 시 글머리표가 글자와 같은 위치에서 시작 */
+  }
+
+  </style>
+
+</head>
+<body>
+  <h1>도서 시리즈</h1>
+  <ul>
+    <li>Do it 시리즈</li>
+    <li>된다 시리즈</li>
+    <li>DCM 프로 사진가</li>
+  </ul>
+
+  <ul  class="inside">
+    <li>Do it 시리즈</li>
+    <li>된다 시리즈</li>
+    <li>DCM 프로 사진가</li>
+  </ul>
+
+
+</body>
+</html>

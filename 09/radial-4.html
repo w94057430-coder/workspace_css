@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- HTML5 문서임을 알림 -->
+<html lang="ko"> <!-- 문서 언어: 한국어 -->
+<head>
+  <meta charset="UTF-8"> <!-- UTF-8 인코딩: 한글 깨짐 방지 -->
+  <title>원형 그러데이션</title> <!-- 브라우저 탭 제목 -->
+  <style>
+    div {
+      width:500px;   /* div 가로 크기: 500px */
+      height:300px;  /* div 세로 크기: 300px */
+      margin:10px;   /* div 간격: 10px */
+    }
+
+    .grad1 {
+      background: skyblue;  
+      /* gradient 미지원 브라우저용 기본 배경색 (fallback) */
+
+      background: radial-gradient(yellow, white, orange);  
+      /* 기본 문법: radial-gradient(색상1, 색상2, 색상3, ...)
+         - 모양 지정(circle/ellipse)을 생략하면 기본은 ellipse(타원형)
+         - 중심에서 바깥으로 색상이 순서대로 변함
+           → 중심 : yellow (노란색)
+           → 중간 : white (흰색)
+           → 바깥 : orange (주황색)
+         결과: 타원 모양으로 노랑→흰색→주황 그라데이션 */
+    }
+
+    .grad2 {
+      background: skyblue;  
+      /* gradient 미지원 브라우저용 기본 배경색 */
+
+      background: radial-gradient(yellow, white 10%, orange 60%);  
+      /* 문법: radial-gradient(색상1 [위치], 색상2 [위치], 색상3 [위치])
+         - yellow : 시작 색상 (중앙에서 노란색으로 시작)
+         - white 10% : 요소의 반지름 10% 지점에서 흰색으로 지정
+                       → 즉, 중심에서 조금 떨어진 부분은 이미 흰색
+         - orange 60% : 요소의 반지름 60% 지점에서 주황색
+                       → 60% 이후부터는 주황색으로 채워짐
+         결과: 
+           → 중앙은 노란색
+           → 중심에서 10% 지점까지 흰색으로 빠르게 변함
+           → 60% 지점에서 주황색으로 바뀌며 바깥쪽은 전부 주황색 */
+    }
+  </style>
+</head>
+<body>
+  <div class="grad1"></div> <!-- 노랑→흰색→주황 (자동 비율 배분) -->
+  <div class="grad2"></div> <!-- 노랑→(10%에서 흰색 고정)→(60%에서 주황색 고정) -->
+</body>
+</html>

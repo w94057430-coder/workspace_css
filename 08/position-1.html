@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 
+      문서에 사용할 문자 인코딩 설정 (한글 깨짐 방지)
+    -->
+
+    <title>CSS position 속성</title>
+    <!-- 
+      브라우저 탭에 표시될 문서 제목
+    -->
+
+    <style>
+      /* 
+        모든 p(문단) 태그에 공통으로 적용되는 기본 스타일 
+      */
+      p {
+        width: 500px;                    /* 가로폭 500픽셀 */
+        height: 200px;                   /* 세로높이 200픽셀 */
+        background-color: #eee;          /* 밝은 회색 배경 */
+        border: 1px solid #ccc;          /* 1픽셀 연회색 실선 테두리 */
+        line-height: 2;                  /* 줄 간격 2 (글씨가 넓게 보임) */
+      }
+
+      /* ───────── position 속성별 스타일 ───────── */
+
+      #static {
+        /* 
+          id="static"인 <p> 태그에 적용
+          position: static → 기본값
+          웹 문서의 자연스러운 흐름(위에서 아래로)에 맞춰 자동 배치됨
+        */
+        position: static;
+      }
+
+      #relative-1 {
+        /* 
+          id="relative-1"인 <p> 태그에 적용
+          position: relative → 기본 위치에서 이동값(left/top 등)을 줄 수 있는 상태
+          이동값을 지정하지 않으면 static과 똑같이 보임
+        */
+        position: relative;
+      }
+
+      #relative-2 {
+        /* 
+          id="relative-2"인 <p> 태그에 적용
+          position: relative → 현재 위치를 기준으로 이동 가능
+        */
+        position: relative;
+
+        left: 100px; /* 현재 위치에서 오른쪽으로 100픽셀 이동 */
+        top: -50px;  /* 현재 위치에서 위로 50픽셀 이동 (음수값은 반대방향) */
+      }
+
+      #fixed {
+        /* 
+          id="fixed"인 <p> 태그에 적용
+          position: fixed → 브라우저 창(화면) 자체를 기준으로 고정시킴
+          스크롤을 내려도 그 자리에 계속 떠있음
+        */
+        width: 100px;                    /* 가로 100픽셀 */
+        height: 100px;                   /* 세로 100픽셀 */
+        background-color: #222;          /* 어두운 회색(거의 검정) 배경 */
+
+        position: fixed;                 /* 브라우저 창 기준으로 고정 */
+
+        right: 30px;                     /* 오른쪽에서 30픽셀 떨어짐 */
+        top: 30px;                       /* 위쪽에서 30픽셀 떨어짐 */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+      실제 화면에 표시되는 부분 
+    -->
+
+    <p id="static">
+      <!-- 
+        position: static → 기본값, 문서 순서대로 배치
+      -->
+      Ex et adipisicing voluptate aliqua cupidatat nulla. Laboris est sint sit
+      aliqua enim. Aute Lorem eu sint aute sunt proident. Do culpa consectetur
+      elit duis laboris reprehenderit incididunt nulla. Pariatur fugiat
+      voluptate ea non amet cupidatat.
+    </p>
+
+    <p id="relative-1">
+      <!-- 
+        position: relative → 이동값 없음 → static처럼 보임 
+      -->
+      Lorem ipsum reprehenderit adipisicing exercitation enim velit veniam
+      incididunt sit consectetur elit exercitation. Magna Lorem excepteur
+      occaecat cupidatat sunt proident tempor do nostrud labore cillum non
+      exercitation voluptate.
+    </p>
+
+    <p id="relative-2">
+      <!-- 
+        position: relative + left/top 값으로 현재 위치에서 이동
+        오른쪽으로 100픽셀, 위로 50픽셀 이동됨
+      -->
+      Excepteur voluptate ad irure ipsum duis. Deserunt cupidatat commodo
+      proident eu mollit cillum commodo quis quis et ad. Velit id duis enim
+      reprehenderit eu dolor Lorem excepteur excepteur.
+    </p>
+
+    <p id="fixed"></p>
+    <!-- 
+      position: fixed → 브라우저 오른쪽 위에
+      30픽셀/30픽셀 떨어진 위치에 100x100 박스가 고정됨
+      (스크롤해도 따라다님)
+    -->
+  </body>
+</html>

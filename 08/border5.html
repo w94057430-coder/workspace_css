@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      #round {
+        border-radius: 25px; 
+        /* 의미:
+          - 박스(또는 이미지)의 모서리를 둥글게 만드는 속성
+          - 25px → 각 모서리의 곡률(둥근 정도)
+          - 값이 클수록 더 동그랗게 됨
+          - 모든 꼭짓점(top-left, top-right, bottom-right, bottom-left)에 적용됨
+        */
+      }
+    </style>
+
+  </head>
+  <body>
+    <img src="./images/cat.jpg" />
+    <img src="./images/cat.jpg" id="round" />
+  </body>
+</html>

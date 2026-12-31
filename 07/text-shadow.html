@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  
+  <style>
+    /* -----------------------
+      h1 선택자: 모든 h1 제목에 적용
+    ------------------------*/
+    h1{
+      font-size: 60px;  
+      /* font-size → 글자 크기 지정
+        값 60px → 글자 높이를 60픽셀로 설정 */
+    }
+
+    /* -----------------------
+      .shadow1 클래스 선택자: 빨간 글자 + 그림자
+    ------------------------*/
+    .shadow1{
+        color: red;  
+      /* color → 글자 색상
+        값 red → 빨간색 글자 */
+      text-shadow: 1px 1px black;
+        
+      /* text-shadow → 글자 그림자 속성
+        값 의미 순서:
+          1px → 그림자의 가로 이동 거리 (오른쪽으로 1px)
+          1px → 그림자의 세로 이동 거리 (아래로 1px)
+          black → 그림자 색상
+        → 결과: 글자 오른쪽 아래로 1px 이동한 검정 그림자 */
+    }
+
+    /* -----------------------
+      .shadow2 클래스 선택자: 그림자만 적용
+    ------------------------*/
+    .shadow2{
+       text-shadow: 5px 5px 3px #ffa500;  
+      /* text-shadow → 글자 그림자
+        값 의미 순서:
+          5px → 그림자 가로 이동 (오른쪽 5px)
+          5px → 그림자 세로 이동 (아래 5px)
+          3px → 그림자 흐림 정도(blur radius) → 숫자가 클수록 더 흐림
+          #ffa500 → 주황색 그림자
+        → 결과: 글자 오른쪽 아래로 그림자가 주황색, 살짝 흐림 */
+    }
+
+    /* -----------------------
+      .shadow3 클래스 선택자: 흰 글자 + 큰 그림자
+    ------------------------*/
+    .shadow3{
+      color: #fff;  
+      /* color → 글자 색상
+        값 #fff → 흰색 */
+
+      text-shadow: 7px -7px 20px #000;  
+      /* text-shadow → 글자 그림자
+        값 의미:
+          7px → 그림자 오른쪽 7px 이동
+          -7px → 그림자 위로 7px 이동(음수값은 위쪽 이동)
+          20px → 그림자 흐림 정도(blur radius)
+          #000 → 검정 그림자
+        → 결과: 글자 위쪽과 오른쪽으로 그림자가 크게 퍼지며 검정색으로 표시 */
+    }
+
+
+  </style>
+
+
+</head>
+<body>
+  <h1 class="shadow1">HTML</h1>
+  <h1 class="shadow2">CSS</h1>
+  <h1 class="shadow3">자바스크립트</h1>
+</body>
+</html>

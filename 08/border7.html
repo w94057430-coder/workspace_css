@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: 200px;
+        height: 150px;
+      }
+      #round1 {
+        border: 2px solid blue; /* 박스 테두리를 파란색 실선 2px로 표시 */
+
+        /* 모서리 둥글게 처리 */
+        border-top-left-radius: 20px;   /* 왼쪽 위 모서리만 20px 만큼 둥글게 */
+        border-top-right-radius: 20px;  /* 오른쪽 위 모서리만 20px 만큼 둥글게 */
+        /* 나머지 두 모서리(왼쪽 아래, 오른쪽 아래)는 직각 모서리 유지 */
+      }
+
+    </style>
+  </head>
+  <body>
+    <div id="round1"></div>
+  </body>
+</html>

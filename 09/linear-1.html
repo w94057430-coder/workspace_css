@@ -1,0 +1,50 @@
+<!DOCTYPE html> <!-- HTML5 문서임을 선언 -->
+<html lang="ko"> <!-- 문서 언어를 한국어(ko)로 설정 -->
+<head>
+  <meta charset="UTF-8"> <!-- 문서의 인코딩 방식을 UTF-8로 지정 (한글 깨짐 방지) -->
+  <title>선형 그러데이션</title> <!-- 브라우저 탭에 표시될 제목 -->
+  <style>
+    div {
+      width:500px;              /* div 요소의 가로 너비를 500픽셀로 설정 */
+      height:300px;             /* div 요소의 세로 높이를 300픽셀로 설정 */
+      border-radius:10px;       /* 모서리를 10픽셀만큼 둥글게 처리 */
+    }
+		
+		.grad {  
+			background: blue;         
+			/* background 속성은 요소의 배경을 설정하는 CSS 속성입니다.
+				여기서는 단순히 'blue'라는 색상 값을 사용했어요.
+				→ 즉, 배경을 순수 파란색(#0000FF)으로 채운다는 의미입니다.
+				이 줄은 "기본 배경색" 또는 "폴백(fallback)"으로도 쓰입니다.
+					- 만약 사용자의 브라우저가 'linear-gradient' 기능을 지원하지 않는다면,
+						최소한 배경이 파란색으로 보이도록 대비책 역할을 합니다. */
+
+			background: linear-gradient(to right bottom, blue, white);  
+			/* background 속성에 'linear-gradient()' 함수(선형 그라데이션)를 지정했습니다.
+				문법: linear-gradient([방향 or 각도], 색상1, 색상2, 색상3, ...)
+					1) 방향(direction) 또는 각도(angle)
+							- to right : 왼쪽 → 오른쪽으로
+							- to bottom : 위쪽 → 아래쪽으로
+							- to right bottom : 왼쪽 위 → 오른쪽 아래(대각선)으로
+							- 각도를 직접 쓸 수도 있음 (예: 45deg → 왼쪽 아래 → 오른쪽 위)
+					2) 색상(color stops)
+							- blue : 시작 색상
+							- white : 끝 색상
+							→ 그라데이션은 시작 색상에서 끝 색상으로 점점 부드럽게 바뀝니다.
+
+				이 코드에서는:
+					- 방향 : 'to right bottom'
+						(왼쪽 위에서 오른쪽 아래 방향으로 색이 번지는 대각선 효과)
+					- 색상 : 'blue → white'
+						(왼쪽 위 모서리 쪽은 파란색, 오른쪽 아래 모서리 쪽은 흰색)
+
+				결과: div 요소 배경에 파란색에서 흰색으로 부드럽게 변화하는
+							대각선(왼쪽 위 → 오른쪽 아래) 선형 그라데이션이 적용됩니다. */
+		}
+
+  </style>
+</head>
+<body>
+  <div class="grad"></div> <!-- grad 클래스를 가진 div → 파란색~흰색 그라데이션 박스 -->
+</body>
+</html>

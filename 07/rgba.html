@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    /* -----------------------
+      body 선택자: 페이지 전체 배경과 텍스트 정렬
+    ------------------------*/
+    body{
+      /* 배경 이미지 설정 */
+      /* url('images/cat.jpg') → 배경으로 사용할 이미지 경로 */
+      /* no-repeat → 배경 이미지를 반복하지 않고 한 번만 표시 */
+      /* fixed → 스크롤해도 배경 이미지가 화면에 고정됨, 움직이지 않음 */
+      background: url('images/bg.jpg') no-repeat fixed cover;
+
+      /* 배경 이미지 크기 설정 */
+      /* cover → 이미지가 화면 전체를 덮도록 확대 또는 축소 */
+      background-size: cover;
+      /* 텍스트 정렬 */
+      text-align: center;  
+      /* center → 페이지 안 모든 텍스트를 가운데 정렬 */
+    }
+
+    /* -----------------------
+      h1 선택자: 제목 글자 스타일
+    ------------------------*/
+    h1{
+      font-size: 160px;  
+      /* font-size → 글자 크기 지정
+        값 160px → 글자 높이를 160픽셀로 설정 */
+
+      font-family: Verdana, Geneva, Tahoma, sans-serif;  
+      /* font-family → 글꼴 지정
+        값 여러 개 지정 가능, 순서대로 브라우저에 설치된 글꼴 적용
+        → Verdana 우선, 없으면 Geneva, 없으면 Tahoma, 없으면 기본 sans-serif 글꼴 */
+    }
+
+    /* -----------------------
+      .color1 클래스 선택자: 흰색 글자
+    ------------------------*/
+    .color1{
+        color:rgb(255,255,255);  
+      /* color → 글자 색상
+        rgb() → 빨강(R), 초록(G), 파랑(B) 값을 0~255 범위로 지정
+        rgb(255,255,255) → 순수한 흰색 */
+    }
+
+    /* -----------------------
+      .color2 클래스 선택자: 반투명 흰색 글자
+    ------------------------*/
+    .color2{
+      color:rgba(255,255,255,0.5) 
+      /* color → 글자 색상
+        rgba() → rgb 색상에 알파(투명도) 값 추가
+        값 의미: R=255, G=255, B=255, A=0.5
+        A(Alpha) → 0(완전 투명) ~ 1(불투명)
+        → 0.5 → 반투명 흰색 글자 */
+    }
+
+  </style>
+
+
+
+</head>
+<body>
+  <h1 class="color1">HTML</h1>
+  <h1 class="color2">CSS</h1>
+</body>
+</html>
